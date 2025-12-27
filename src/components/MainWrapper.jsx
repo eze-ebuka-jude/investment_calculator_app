@@ -5,7 +5,6 @@ import TableWrapper from "./Table"
 import { calculateInvestmentResults } from "../util/investment"
 import InvalidDuration from "./InvalidDuration"
 
-
 const MainWrapper = () => {
     const [initialVal, setInitialVal ] = useState("")
     const [annualVal, setAnnualVal ] = useState("")
